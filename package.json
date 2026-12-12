@@ -1,0 +1,15 @@
+{
+  "name": "site-health-check",
+  "version": "1.0.0",
+  "description": "Automated health checks for a live website: smoke, SEO and accessibility tests with Playwright, run in CI on every push, pull request and daily.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "author": "Sebastián Millán Higuita",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

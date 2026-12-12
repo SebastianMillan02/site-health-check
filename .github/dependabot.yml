@@ -1,0 +1,13 @@
+# Opens a pull request every week when a dependency has an update,
+# so the project doesn't fall behind on fixes and security patches.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
